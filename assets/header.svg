@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="100%" role="img" aria-label="Rohith Madineni - ML + healthcare AI tinkerer, Full-stack builder, Automates the boring stuff">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f0c29"/>
+      <stop offset="0.5" stop-color="#302b63"/>
+      <stop offset="1" stop-color="#24243e"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7ee7ff"/>
+      <stop offset="0.5" stop-color="#b794f6"/>
+      <stop offset="1" stop-color="#ff7eb6"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.5 0;0.5 0;-0.5 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="round"><rect width="1000" height="260" rx="18"/></clipPath>
+    <style>
+      .name { font: 800 64px -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: url(#title); }
+      .role { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #e8e6ff; }
+      .name { opacity: 0; animation: rise 1.2s ease-out 0.2s forwards; }
+      @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+      @media (prefers-reduced-motion: reduce) { .name { animation: none; opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#round)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+
+    <!-- twinkling stars -->
+    <circle cx="0" cy="0" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.0s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="137" cy="61" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.7s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="274" cy="122" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="411" cy="33" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.1s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+    <circle cx="548" cy="94" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.8s" begin="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="685" cy="5" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.0s" begin="2s" repeatCount="indefinite"/></circle>
+    <circle cx="822" cy="66" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.7s" begin="2.4000000000000004s" repeatCount="indefinite"/></circle>
+    <circle cx="959" cy="127" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="96" cy="38" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.1s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="233" cy="99" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.8s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="370" cy="10" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.0s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+    <circle cx="507" cy="71" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.7s" begin="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="644" cy="132" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" begin="2s" repeatCount="indefinite"/></circle>
+    <circle cx="781" cy="43" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.1s" begin="2.4000000000000004s" repeatCount="indefinite"/></circle>
+    <circle cx="918" cy="104" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.8s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="55" cy="15" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.0s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="192" cy="76" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.7s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="329" cy="137" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+    <circle cx="466" cy="48" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.1s" begin="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="603" cy="109" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.8s" begin="2s" repeatCount="indefinite"/></circle>
+    <circle cx="740" cy="20" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.0s" begin="2.4000000000000004s" repeatCount="indefinite"/></circle>
+    <circle cx="877" cy="81" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.7s" begin="0s" repeatCount="indefinite"/></circle>
+    <circle cx="14" cy="142" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" begin="0.4s" repeatCount="indefinite"/></circle>
+    <circle cx="151" cy="53" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.1s" begin="0.8s" repeatCount="indefinite"/></circle>
+    <circle cx="288" cy="114" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="4.8s" begin="1.2000000000000002s" repeatCount="indefinite"/></circle>
+    <circle cx="425" cy="25" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.0s" begin="1.6s" repeatCount="indefinite"/></circle>
+    <circle cx="562" cy="86" r="1.2" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="2.7s" begin="2s" repeatCount="indefinite"/></circle>
+    <circle cx="699" cy="147" r="1.8" fill="#fff"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3.4s" begin="2.4000000000000004s" repeatCount="indefinite"/></circle>
+
+    <!-- drifting waves -->
+    <path fill="#7ee7ff" fill-opacity="0.10" d="M0 205 Q125 175 250 205 T500 205 T750 205 T1000 205 T1250 205 T1500 205 V260 H0Z">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-500 0" dur="14s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#b794f6" fill-opacity="0.14" d="M0 218 Q125 195 250 218 T500 218 T750 218 T1000 218 T1250 218 T1500 218 V260 H0Z">
+      <animateTransform attributeName="transform" type="translate" values="-500 0;0 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#ff7eb6" fill-opacity="0.16" d="M0 232 Q125 214 250 232 T500 232 T750 232 T1000 232 T1250 232 T1500 232 V260 H0Z">
+      <animateTransform attributeName="transform" type="translate" values="0 0;-500 0" dur="7s" repeatCount="indefinite"/>
+    </path>
+
+    <text x="500" y="112" text-anchor="middle" class="name">Rohith Madineni</text>
+    
+  <clipPath id="clip0"><rect x="289" y="150" height="44" width="0">
+    <animate attributeName="width" values="0;0;422;422;0;0" keyTimes="0.0000;0.0000;0.1333;0.2667;0.3167;1.0000" dur="12s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="289" y="182" font-size="26" class="role" clip-path="url(#clip0)">ML + healthcare AI tinkerer</text>
+  <rect y="156" width="3" height="30" fill="#7ee7ff" opacity="0">
+    <animate attributeName="x" values="289;289;711;711;289;289" keyTimes="0.0000;0.0000;0.1333;0.2667;0.3167;1.0000" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.0000;0.1333;0.2667;0.3167;1.0000" dur="12s" repeatCount="indefinite"/>
+  </rect>
+
+  <clipPath id="clip1"><rect x="360" y="150" height="44" width="0">
+    <animate attributeName="width" values="0;0;281;281;0;0" keyTimes="0.0000;0.3333;0.4667;0.6000;0.6500;1.0000" dur="12s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="360" y="182" font-size="26" class="role" clip-path="url(#clip1)">Full-stack builder</text>
+  <rect y="156" width="3" height="30" fill="#7ee7ff" opacity="0">
+    <animate attributeName="x" values="360;360;641;641;360;360" keyTimes="0.0000;0.3333;0.4667;0.6000;0.6500;1.0000" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.3333;0.4667;0.6000;0.6500;1.0000" dur="12s" repeatCount="indefinite"/>
+  </rect>
+
+  <clipPath id="clip2"><rect x="297" y="150" height="44" width="0">
+    <animate attributeName="width" values="0;0;406;406;0;0" keyTimes="0.0000;0.6667;0.8000;0.9333;0.9833;1.0000" dur="12s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="297" y="182" font-size="26" class="role" clip-path="url(#clip2)">Automates the boring stuff</text>
+  <rect y="156" width="3" height="30" fill="#7ee7ff" opacity="0">
+    <animate attributeName="x" values="297;297;703;703;297;297" keyTimes="0.0000;0.6667;0.8000;0.9333;0.9833;1.0000" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.0000;0.6667;0.8000;0.9333;0.9833;1.0000" dur="12s" repeatCount="indefinite"/>
+  </rect>
+  </g>
+</svg>
